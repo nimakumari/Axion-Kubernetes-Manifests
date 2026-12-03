@@ -8,5 +8,5 @@ resources:
 
 images:
   - name: axionacr1.azurecr.io/axionuigit
-    newName: axionacr1.azurecr.io/axionuigit
-    newTag: "608"
+    newName: nimadevacr20260906.azurecr.io/axionui
+    newTag: "31"
