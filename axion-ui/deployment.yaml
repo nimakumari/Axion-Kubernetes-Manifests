@@ -21,7 +21,7 @@ spec:
     spec:
       containers:
         - name: axion-ui
-          image: axionacr1.azurecr.io/axionuigit:608
+          image: nimadevacr20260906.azurecr.io/axionui:31
           imagePullPolicy: Always
 
           ports:
